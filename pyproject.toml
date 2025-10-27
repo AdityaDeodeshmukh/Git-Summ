@@ -1,0 +1,19 @@
+[project]
+name = "git-summ"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "typer[all]>=0.20.0",
+]
+
+[project.scripts]
+git-summ = "git_summ.cli:app"
+
+[dependency-groups]
+dev = [
+    "black>=25.9.0",
+    "isort>=7.0.0",
+    "pre-commit>=4.3.0",
+]
